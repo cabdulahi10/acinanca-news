@@ -1,2 +1,2 @@
 # acinanca-news
-ACINANCA Global Technology News Platform
+ACINANCA NEWS Global Technology News Platform
